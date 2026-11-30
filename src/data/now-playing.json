@@ -1,7 +1,3 @@
 {
-  "isPlaying": true,
-  "song": "urban noise",
-  "artist": "LOMAJI",
-  "albumArt": "https://i.scdn.co/image/ab67616d0000b273b7bbb745d1e03609c58a8252",
-  "progress": 81
+  "isPlaying": false
 }
