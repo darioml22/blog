@@ -1,7 +1,3 @@
 {
-  "isPlaying": false,
-  "song": "sometimes",
-  "artist": "my bloody valentine",
-  "albumArt": "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
-  "progress": 81
+  "isPlaying": false
 }
