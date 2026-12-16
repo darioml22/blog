@@ -1,7 +1,3 @@
 {
-  "isPlaying": true,
-  "song": "Omega (Poema Para Los Muertos) - Remastered 2016",
-  "artist": "Enrique Morente, Lagartija Nick, Miguel Angel Cortés",
-  "albumArt": "https://i.scdn.co/image/ab67616d0000b27308c826a421137a7ac299dcfa",
-  "progress": 35
+  "isPlaying": false
 }
