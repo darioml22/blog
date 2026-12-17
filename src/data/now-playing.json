@@ -1,3 +1,7 @@
 {
-  "isPlaying": false
+  "isPlaying": true,
+  "song": "Homeboy",
+  "artist": "Adorable",
+  "albumArt": "https://i.scdn.co/image/ab67616d0000b273f95fabd88252e640a6bec7e1",
+  "progress": 80
 }
