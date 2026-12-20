@@ -1,7 +1,3 @@
 {
-  "isPlaying": true,
-  "song": "Bright",
-  "artist": "東京酒吐座(Tokyo Shoegazer)",
-  "albumArt": "https://i.scdn.co/image/ab67616d0000b273183b3bf74fbc15e35601ee10",
-  "progress": 33
+  "isPlaying": false
 }
