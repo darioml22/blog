@@ -1,7 +1,3 @@
 {
-  "isPlaying": true,
-  "song": "Desnuda la mañana",
-  "artist": "Triana",
-  "albumArt": "https://i.scdn.co/image/ab67616d0000b2732308c9c9a2b68f628d1ad1b3",
-  "progress": 41
+  "isPlaying": false
 }
